@@ -1,0 +1,17 @@
+{
+  "case_id": "demo-academic-ppt",
+  "title": "示例：从论文材料生成可复核学术汇报",
+  "materials": [
+    "examples/sample_paper.md"
+  ],
+  "audience": "同行评审",
+  "slide_count": 6,
+  "output_contract": {
+    "presentation": "可编辑 pptx 路径",
+    "evidence_map": "页级证据映射",
+    "render": "PDF/PNG 预览",
+    "status": "运行状态",
+    "uncertainties": "不确定性列表",
+    "case_id": "案例标识"
+  }
+}
