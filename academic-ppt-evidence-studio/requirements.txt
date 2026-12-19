@@ -1,0 +1,5 @@
+# Runtime dependencies (all optional at install time; scripts degrade gracefully)
+python-pptx>=1.0.0
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+python-docx>=1.1.0
