@@ -1,0 +1,51 @@
+# 受控词表（每行：规范形<TAB>同义形1|同义形2|…，# 开头为注释）
+dft	density functional theory|density-functional theory|密度泛函|密度泛函理论
+molecular-dynamics	molecular dynamics|MD simulation|分子动力学
+monte-carlo	monte carlo|蒙特卡洛|MC simulation
+machine-learning	machine learning|机器学习|ML
+deep-learning	deep learning|深度学习|neural network|神经网络
+sem	SEM|scanning electron microscopy|扫描电镜
+tem	TEM|transmission electron microscopy|透射电镜
+xrd	XRD|x-ray diffraction|x射线衍射|X 射线衍射
+xps	XPS|x-ray photoelectron spectroscopy|x射线光电子能谱
+afm	AFM|atomic force microscopy|原子力显微
+cyclic-voltammetry	cyclic voltammetry|CV|循环伏安
+dsc	DSC|differential scanning calorimetry|差示扫描量热
+tga	TGA|thermogravimetric analysis|热重分析
+nmr	NMR|nuclear magnetic resonance|核磁共振
+ftir	FTIR|fourier transform infrared|傅里叶红外
+raman	raman spectroscopy|拉曼光谱
+photoluminescence	photoluminescence|PL spectrum|荧光光谱|光致发光
+absorption-spectrum	absorption spectrum|UV-vis|紫外可见|吸收光谱
+catalysis	catalysis|catalytic|催化|催化剂
+graphene	graphene|石墨烯
+perovskite	perovskite|钙钛矿
+moS2	moS2|MoS₂|molybdenum disulfide|二硫化钼
+silicon	silicon|硅|Si wafer|silicon wafer
+quantum-dot	quantum dot|QD|量子点
+nanowire	nanowire|纳米线
+nanoparticle	nanoparticle|纳米颗粒|nanoparticles
+thin-film	thin film|薄膜
+surface-energy	surface energy|表面能
+band-gap	band gap|bandgap|带隙
+photovoltaic	photovoltaic|solar cell|太阳能电池|光伏
+battery	battery|锂电池|锂离子电池|lithium-ion|LIB
+supercapacitor	supercapacitor|超级电容器
+hydrogen-evolution	hydrogen evolution|HER|析氢
+oxygen-reduction	oxygen reduction|ORR|氧还原
+co2-reduction	CO2 reduction|CO₂ reduction|二氧化碳还原|CO2RR
+crystal-structure	crystal structure|晶体结构
+phase-transition	phase transition|相变
+microstructure	microstructure|显微组织|微观结构
+mechanical-property	mechanical property|力学性能|mechanical properties
+thermal-conductivity	thermal conductivity|导热|热导率
+first-principles	first-principles|第一性原理|ab initio
+td-dft	TD-DFT|time-dependent DFT|含时密度泛函
+bayesian	bayesian|贝叶斯
+optimization	optimization|优化|optimisation
+molecular-docking	molecular docking|分子对接
+crispr	CRISPR|基因编辑
+cell-culture	cell culture|细胞培养
+protein-folding	protein folding|蛋白质折叠
+genomics	genomics|基因组学
+proteomics	proteomics|蛋白质组学
