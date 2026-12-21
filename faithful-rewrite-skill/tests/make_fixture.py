@@ -55,7 +55,7 @@ def build_docx(path: Path) -> None:
     comments = (
         f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         f'<w:comments xmlns:w="{NS_W}">'
-        + comment("1", "editor", "请删除无信息量套话，但保留回馈评价这一研究对象。")
+        + comment("1", "editor", "请删除无信息量套话，但逐字保留回馈评价这一研究对象。")
         + comment("2", "editor", "趋势重报与套式解释需压缩；保留A高于B的比较方向与两项可能解释。")
         + comment("3", "editor", "Keep the constructed-example status and citation [3].")
         + "</w:comments>"

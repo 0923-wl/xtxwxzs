@@ -22,9 +22,16 @@ common_file_names:
   output: output-requirements.md
 word_extension: .docx
 
+# 选案：多案例根目录必须显式给编号，禁止静默选第一个
+case_id: null                 # 运行时用 --case-id / CASE_ID 指定 C01|C02|C03|P01
+fail_on_ambiguous_case: true
+report_case_candidates: true
+
 # 输出
 output_path: /app/output/result.json
 work_dir: /app/work
+rewrite_id_prefix_forbidden: true   # replacement 不带 E01 / 【E01】 / [E01] 前缀
+tool_call_budget: 15
 
 # 严格模式：数字、引文、锁定文字必须逐字符保留
 strict_literal_preservation: true
