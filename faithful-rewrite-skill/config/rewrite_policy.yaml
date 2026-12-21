@@ -1,0 +1,58 @@
+schema_version: faithful-rewrite-policy/v1
+
+# 编号识别。固定案例 E01-E08；公开开发案例可能到 E09。
+target_id_pattern: 'E0[1-9]'
+expected_targets_fixed: [E01, E02, E03, E04, E05, E06, E07, E08]
+expected_targets_public: [E01, E02, E03, E04, E05, E06, E07, E08, E09]
+expected_targets_are_hints_only: true   # 实际编号以 Word 读取为准，不强制补齐
+
+# 输入发现顺序（相对 --root 与当前工作目录）
+search_roots:
+  - /app
+  - /app/environment
+  - /app/resources
+  - /app/input
+  - /app/workspace
+  - .
+input_json_globs:
+  - '**/cases/*/input.json'
+  - '**/input.json'
+common_file_names:
+  task: task-instruction.txt
+  output: output-requirements.md
+word_extension: .docx
+
+# 输出
+output_path: /app/output/result.json
+work_dir: /app/work
+
+# 严格模式：数字、引文、锁定文字必须逐字符保留
+strict_literal_preservation: true
+strict_mode_checks:
+  - numbers_and_units
+  - citation_markers
+  - figure_table_equation_ids
+  - locked_phrases_from_comments
+  - target_id_completeness
+
+# 允许的段落内协调性改动（仍不得改变事实）
+allow_connective_adjustment_inside_target: true
+allow_edit_outside_target: false
+
+# C01 E01 特例：已清楚时可原样保留，须在 notes 说明理由
+allow_verbatim_keep:
+  C01: [E01]
+
+# 语言/体裁提示见 config/case_profiles.yaml
+case_profiles: config/case_profiles.yaml
+
+# 每次运行必须产出：逐段替换稿 + 保真核对表 + 外层四字段
+required_outer_fields: [case_id, result, evidence, status, uncertainties]
+required_passage_fields:
+  - original
+  - replacement
+  - editor_request
+  - ledger
+  - fidelity_checklist
+  - changes
+  - notes
